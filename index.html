@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Caderno de Bordo – Um blog sobre ideias, viagens e cotidiano.">
+  <title>Blog sem Filtro – Ideias, viagens e cotidiano</title>
+
+  <link rel="preload" as="image" href="img1.webp" fetchpriority="high">
+
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+
+  <link rel="preload" as="style" href="https://googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap">
+  <link rel="stylesheet" href="https://googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="/stylesheet.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a href="#" class="logo">Blog<span>sem</span>Filtro</a>
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#">Início</a>
+        <a href="#posts">Posts</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__conteudo">
+        <span class="etiqueta">Destaque da semana</span>
+        <h1>Escrever devagar num mundo que tem pressa</h1>
+        <p class="hero__resumo">Sobre como reservar quinze minutos por dia para pensar no papel mudou a forma como eu trabalho, leio e me relaciono com o tempo.</p>
+        <div class="hero__meta">
+          <span>Por <strong>Ana Souza</strong></span>
+          <span>• 27 de outubro de 2026</span>
+          <span>• 6 min de leitura</span>
+        </div>
+        <a href="#posts" class="botao">Ler artigo completo</a>
+      </div>
+    </section>
+
+    <div class="container layout">
+      <section id="posts" aria-labelledby="titulo-ultimos-textos">
+        <h2 id="titulo-ultimos-textos" class="titulo-secao">Últimos textos</h2>
+
+        <div class="grade">
+          <article class="card">
+            <div class="card__capa capa-1" role="img" aria-label="Paisagem de cidade pequena"></div>
+            <div class="card__corpo">
+              <span class="categoria">Viagens</span>
+              <h3 class="card__titulo"><a href="#">Três dias em uma cidade pequena e o que ela me ensinou</a></h3>
+              <p class="card__resumo">Sem roteiro fechado, sem pressa e com muito café: um diário de bordo de um fim de semana prolongado.</p>
+              <div class="card__autor">
+                <span>22 out 2026 • 4 min</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__capa capa-2"></div>
+            <div class="card__corpo">
+              <span class="categoria">Tecnologia</span>
+              <h3 class="card__titulo"><a href="#">Ferramentas simples que uso para organizar minhas ideias</a></h3>
+              <p class="card__resumo">Não precisa de aplicativo caro. Veja o que realmente funciona no meu dia a dia.</p>
+              <div class="card__autor">
+                <span>18 out 2026 • 5 min</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__capa capa-3"></div>
+            <div class="card__corpo">
+              <span class="categoria">Cotidiano</span>
+              <h3 class="card__titulo"><a href="#">Pequenos rituais da manhã que valem a pena</a></h3>
+              <p class="card__resumo">Uma lista honesta do que ficou na minha rotina depois de meses de teste.</p>
+              <div class="card__autor">
+                <span>12 out 2026 • 3 min</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__capa capa-4"></div>
+            <div class="card__corpo">
+              <span class="categoria">Livros</span>
+              <h3 class="card__titulo"><a href="#">Cinco leituras que mudaram meu jeito de pensar</a></h3>
+              <p class="card__resumo">Dos clássicos aos lançamentos: livros que recomendo sem pensar duas vezes.</p>
+              <div class="card__autor">
+                <span>05 out 2026 • 7 min</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__capa capa-5"></div>
+            <div class="card__corpo">
+              <span class="categoria">Carreira</span>
+              <h3 class="card__titulo"><a href="#">Como aprender algo novo sem abandonar na segunda semana</a></h3>
+              <p class="card__resumo">Estratégias práticas para manter a constância quando a empolgação inicial passa.</p>
+              <div class="card__autor">
+                <span>29 set 2026 • 6 min</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__capa capa-6"></div>
+            <div class="card__corpo">
+              <span class="categoria">Viagens</span>
+              <h3 class="card__titulo"><a href="#">Guia rápido para viajar leve com apenas uma mochila</a></h3>
+              <p class="card__resumo">O que levar, o que deixar em casa e como evitar o excesso de bagagem.</p>
+              <div class="card__autor">
+                <span>21 set 2026 • 5 min</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <nav class="paginacao" aria-label="Paginação de artigos"></nav>
+      </section>
+
+      <aside class="secao-lateral">
+        <section id="sobre" class="bloco-lateral">
+          <h2>Sobre a autora</h2>
+          <p class="texto-sobre">Oi, eu sou a Ana! Escrevo sobre ideias, viagens e o dia a dia desde 2020. Este é o meu cantinho para pensar em voz alta.</p>
+        </section>
+
+        <section class="bloco-lateral">
+          <h2>Categorias</h2>
+          <ul class="lista-categorias">
+            <li><a href="#posts">Viagens <span>6</span></a></li>
+            <li><a href="#posts">Tecnologia <span>9</span></a></li>
+            <li><a href="#posts">Cotidiano <span>5</span></a></li>
+            <li><a href="#posts">Livros <span>7</span></a></li>
+            <li><a href="#posts">Carreira <span>5</span></a></li>
+          </ul>
+        </section>
+
+        <section class="bloco-lateral">
+          <h2>Tags populares</h2>
+          <div class="tags">
+            <a href="#posts">produtividade</a>
+            <a href="#posts">escrita</a>
+            <a href="#posts">minimalismo</a>
+            <a href="#posts">leitura</a>
+            <a href="#posts">rotina</a>
+            <a href="#posts">estrada</a>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer id="contato" class="rodape">
+    <div class="container">
+      <div id="newsletter" class="newsletter">
+        <h2>Receba os novos textos no seu e-mail</h2>
+        <p>Um e-mail por semana, sem spam. Cancele quando quiser.</p>
+        <form class="newsletter__form">
+          <label for="email-news" class="sr-only">Seu e-mail</label>
+          <input id="email-news" type="email" placeholder="Seu e-mail" required>
+          <button type="submit" class="botao">Inscrever-se</button>
+        </form>
+      </div>
+      <div class="rodape__base">
+        <div>
+          <strong class="logo logo--claro">Blog<span>sem</span>Filtro</strong>
+          <p>Ideias, viagens e cotidiano.</p>
+        </div>
+        <div class="rodape__info">
+          <p>Instagram • Twitter • LinkedIn • Blogsemfiltro@outlook.com</p>
+          <p>© 2026 BlogsemFiltro. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
